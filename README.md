@@ -9,8 +9,6 @@
 
 ---
 
-<img align="right" width="300" alt="Coding at night" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" />
-
 ### 🇪🇸 Español
 
 - 🚀 Desarrollador **backend** enfocado en **Python / FastAPI**, APIs REST y arquitectura por capas.
@@ -28,6 +26,10 @@
 - 📫 Reach me: **jean.solisca3@hotmail.com**
 
 ---
+
+<p align="center">
+  <img width="320" alt="Coding at night" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" />
+</p>
 
 ## 🛠️ Tech Stack
 
