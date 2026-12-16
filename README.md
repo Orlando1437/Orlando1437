@@ -1,96 +1,104 @@
+<h1 align="center">Hi 👋, I'm Jean Orlando (Orlando)</h1>
+<h3 align="center">Backend Developer · AI Engineer — Lima, Perú 🇵🇪</h3>
 
-<h1 align="center"><b>Hi, I'm Orlando </b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
-<!--  -->
 <p align="center">
-  <a><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=C9F6BCE9&width=435&lines=Fullstack+Developer;Automation+%26+Web+Development;%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%B3%E3%81%A7%E5%B8%B8%E3%81%AB%E6%94%B9%E5%96%84%E3%81%95%E3%82%8C%E3%82%8B%E3%82%B3%E3%83%BC%E3%83%89" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0F766E&center=true&width=480&lines=Backend+Developer;Python+%26+FastAPI;AI+%26+LLM+Engineer;Always+learning%2C+always+building" alt="Typing SVG" />
+  </a>
 </p>
-<br>
-<a target="_blank" align="center">
-  <img align="right" top="400" height="200" width="300" alt="GIF" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif">
-</a>
 
-- 🚀 Backend developer focused on FastAPI, automation workflows and scalable API architecture.
+---
 
-- 🐳 Building modern backend applications with Docker, SQLAlchemy, MySQL and REST APIs.
+### 🇪🇸 Español
 
-- ⚡ Interested in automation, DevOps and backend systems optimization.
+- 🚀 Desarrollador **backend** enfocado en **Python / FastAPI**, APIs REST y arquitectura por capas.
+- 🧠 Especializado en **IA aplicada**: agentes con **LLMs**, **Claude**, **MCP** y **n8n**.
+- 🐳 Despliegue con **Docker**, **GitLab CI/CD** y **Kubernetes**.
+- 🌱 Mejorando mi lado **full-stack** con **React**.
+- 📫 Escríbeme: **jean.solisca3@hotmail.com**
 
-- 🧠 Currently improving my fullstack workflow with React, FastAPI and modern web technologies.
-<br/>
+### 🇬🇧 English
 
-## **🚀 Technologies I work with**
-### 🖥️ Frontend
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+- 🚀 **Backend** developer focused on **Python / FastAPI**, REST APIs and layered architecture.
+- 🧠 Specialized in **applied AI**: **LLM** agents, **Claude**, **MCP** and **n8n**.
+- 🐳 Shipping with **Docker**, **GitLab CI/CD** and **Kubernetes**.
+- 🌱 Leveling up my **full-stack** skills with **React**.
+- 📫 Reach me: **jean.solisca3@hotmail.com**
 
-### 🧠 Backend
+---
+
+## 🛠️ Tech Stack
+
+**Backend**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![REST](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
 
-### 🗄️ Databases
+**AI & LLM**
+
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-Model_Context_Protocol-5A45FF?style=for-the-badge)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+
+**Frontend**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Databases**
+
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### 🐳 Automation & DevOps
-![n8n](https://img.shields.io/badge/n8n-000000?style=for-the-badge&logo=n8n&logoColor=white)
+**DevOps & Tools**
+
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 
-<br/>
+**Mobile**
 
-## **📊 GitHub Stats**
-<p align="left">
-  <img align="center"
-    src="https://github-readme-stats.vercel.app/api/top-langs?username=Orlando1437&show_icons=true&locale=en&layout=compact&bg_color=0d1117&text_color=ffffff"
-    alt="Top Languages"
-  />
-</p>
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
-<br/>
+---
 
-## **🎨 Featured Projects**
+## 📊 GitHub Stats
 
-<!-- Cuando tengas proyectos, solo reemplaza el repo y descomenta lo siguiente -->
-
-
-<p align="left">
-  <a href="https://github.com/Orlando1437/task-api-fastapi">
-    TASK API
-  </a>
-</p>
-
-<p align="left">
-  <a href="https://github.com/Orlando1437/jwt-auth-service.git">
-    JWT AUTHENTICATION
-  </a>
-</p>
-
-<br>
-<h3 align="center" > <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" height="30" style="margin-right: 10px;">Connect with me 🤝 </h3>
 <p align="center">
-
- <div align="center"  class="icons-social" style="margin-left: 10px;">
-    <a style="margin-left: 10px;"  target="_blank" href="https://www.linkedin.com/in/orlando-solis-castillo-67408a369/">
-    <img src="https://img.icons8.com/doodle/40/000000/linkedin--v2.png"></a>
-    <a style="margin-left: 10px;" target="_blank" href="https://github.com/Orlando1437">
-    <img src="https://img.icons8.com/doodle/40/000000/github--v1.png"></a>
-    <a style="margin-left: 10px;" target="_blank" href="mailto:jean.solisca1@gmail.com">
-    <img src="https://img.icons8.com/doodle/40/000000/gmail--v2.png"></a>
-    <!--<a style="margin-left: 10px;" target="_blank" href="https://stackoverflow.com/users/12053852/saurabh-chavan?tab=profile">
-    <img src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/40/000000/external-stack-overflow-is-a-question-and-answer-site-for-professional-logo-color-tal-revivo.png"></a>
-    <a style="margin-left: 10px;" target="_blank" href="https://dev.to/100rabhcsmc">
-    <img src="https://img.icons8.com/external-sketchy-juicy-fish/0.6x/external-blog-online-services-sketchy-sketchy-juicy-fish.png"></a>
-    <a style="margin-left: 10px;" target="_blank" href="https://instagram.com/100rabhch">
-    <img src="https://img.icons8.com/doodle/40/000000/instagram-new--v2.png"></a>
-    <a style="margin-left: 10px;" target="_blank" href="https://twitter.com/100rabhcsmc">
-    <img src="https://img.icons8.com/doodle/1x/twitter-squared--v2.png" ></a>
-    <a style="margin-left: 10px;" target="_blank" href="https://www.youtube.com/channel/UC-ZdNkKNHC6KguDqNFKO2Nw?view_as=subscriber">
-    <img src="https://img.icons8.com/doodle/1x/youtube--v2.png" ></a>
-    <a style="margin-left: 5px;" target="_blank" href="https://github.com/100rabhcsmc/Me.io/blob/master/01SaurabhChavanReactNativeResume.pdf">
-    <img src="https://img.icons8.com/plasticine/0.5x/resume.png" ></a> -->
-  </div>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Orlando1437&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=Orlando1437&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
-<br/>
+
+---
+
+## 🎯 Featured Projects / Proyectos destacados
+
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| 🔐 [**jwt-auth-service**](https://github.com/Orlando1437/jwt-auth-service) | API de autenticación con JWT / JWT authentication API | `FastAPI` `JWT` `SQLAlchemy` `MySQL` `Docker` |
+| ✅ [**task-api-fastapi**](https://github.com/Orlando1437/task-api-fastapi) | API de gestión de tareas / Task management API | `FastAPI` `SQLAlchemy` `MySQL` `Docker` |
+
+<!-- Cuando hagas públicos estos repos, descomenta estas filas:
+| 🏢 [**kta_yl**](https://github.com/Orlando1437/kta_yl) | Sistema de gestión para negocio familiar / Family business management app | `React` `FastAPI` `PostgreSQL` `Supabase` `Cloudflare` |
+| 🤖 [**agente-ventas-ia**](https://github.com/Orlando1437/agente-ventas-ia) | Agente de ventas con IA (proyecto académico) / AI sales agent | `FastAPI` `Ollama` `n8n` `MySQL` `Docker` |
+-->
+
+---
+
+<h3 align="center">🤝 Connect with me / Conecta conmigo</h3>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/orlando-solis-castillo-67408a369/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:jean.solisca3@hotmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
