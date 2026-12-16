@@ -88,9 +88,9 @@
 |---|---|---|
 | 🔐 [**jwt-auth-service**](https://github.com/Orlando1437/jwt-auth-service) | API de autenticación con JWT / JWT authentication API | `FastAPI` `JWT` `SQLAlchemy` `MySQL` `Docker` |
 | ✅ [**task-api-fastapi**](https://github.com/Orlando1437/task-api-fastapi) | API de gestión de tareas / Task management API | `FastAPI` `SQLAlchemy` `MySQL` `Docker` |
-
-<!-- Cuando hagas públicos estos repos, descomenta estas filas:
 | 🏢 [**kta_yl**](https://github.com/Orlando1437/kta_yl) | Sistema de gestión para negocio familiar / Family business management app | `React` `FastAPI` `PostgreSQL` `Supabase` `Cloudflare` |
+
+<!-- Cuando subas tu tesis a GitHub, descomenta esta fila:
 | 🤖 [**agente-ventas-ia**](https://github.com/Orlando1437/agente-ventas-ia) | Agente de ventas con IA (proyecto académico) / AI sales agent | `FastAPI` `Ollama` `n8n` `MySQL` `Docker` |
 -->
 
