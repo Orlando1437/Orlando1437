@@ -86,16 +86,13 @@
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
+| 🤖 [**agente-ventas-ia**](https://github.com/Orlando1437/agente-ventas-ia) | Agente de ventas con IA para una MYPE (tesis): LLM local, lead scoring y seguimientos automáticos / AI sales agent | `FastAPI` `Ollama` `n8n` `React` `MySQL` `Docker` |
 | 🧠 [**rag-api-ollama**](https://github.com/Orlando1437/rag-api-ollama) | Preguntas sobre tus documentos con IA local y fuentes citadas / RAG API with local LLMs | `FastAPI` `PostgreSQL` `pgvector` `Ollama` `Docker` |
 | 🔌 [**mcp-sql-explorer**](https://github.com/Orlando1437/mcp-sql-explorer) | Servidor MCP para que una IA consulte bases SQL en solo lectura / Read-only SQL MCP server | `Python` `MCP` `SQLAlchemy` `sqlglot` |
 | ✅ [**task-api-fastapi**](https://github.com/Orlando1437/task-api-fastapi) | API de tareas v2: JWT, bloqueo por intentos, errores RFC 9457 / Task API v2 | `FastAPI` `SQLAlchemy` `Alembic` `MySQL` `Docker` |
 | 📱 [**task-app-flutter**](https://github.com/Orlando1437/task-app-flutter) | App móvil y web que consume task-api-fastapi / Mobile & web client app | `Flutter` `Dart` `Provider` `Material 3` |
 | 🔐 [**jwt-auth-service**](https://github.com/Orlando1437/jwt-auth-service) | API de autenticación con JWT / JWT authentication API | `FastAPI` `JWT` `SQLAlchemy` `MySQL` `Docker` |
 | 🏢 [**kta_yl**](https://github.com/Orlando1437/kta_yl) | Sistema de gestión para negocio familiar / Family business management app | `React` `FastAPI` `PostgreSQL` `Supabase` `Cloudflare` |
-
-<!-- Cuando subas tu tesis a GitHub, descomenta esta fila:
-| 🤖 [**agente-ventas-ia**](https://github.com/Orlando1437/agente-ventas-ia) | Agente de ventas con IA (proyecto académico) / AI sales agent | `FastAPI` `Ollama` `n8n` `MySQL` `Docker` |
--->
 
 ---
 
