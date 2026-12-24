@@ -86,8 +86,11 @@
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
+| 🧠 [**rag-api-ollama**](https://github.com/Orlando1437/rag-api-ollama) | Preguntas sobre tus documentos con IA local y fuentes citadas / RAG API with local LLMs | `FastAPI` `PostgreSQL` `pgvector` `Ollama` `Docker` |
+| 🔌 [**mcp-sql-explorer**](https://github.com/Orlando1437/mcp-sql-explorer) | Servidor MCP para que una IA consulte bases SQL en solo lectura / Read-only SQL MCP server | `Python` `MCP` `SQLAlchemy` `sqlglot` |
+| ✅ [**task-api-fastapi**](https://github.com/Orlando1437/task-api-fastapi) | API de tareas v2: JWT, bloqueo por intentos, errores RFC 9457 / Task API v2 | `FastAPI` `SQLAlchemy` `Alembic` `MySQL` `Docker` |
+| 📱 [**task-app-flutter**](https://github.com/Orlando1437/task-app-flutter) | App móvil y web que consume task-api-fastapi / Mobile & web client app | `Flutter` `Dart` `Provider` `Material 3` |
 | 🔐 [**jwt-auth-service**](https://github.com/Orlando1437/jwt-auth-service) | API de autenticación con JWT / JWT authentication API | `FastAPI` `JWT` `SQLAlchemy` `MySQL` `Docker` |
-| ✅ [**task-api-fastapi**](https://github.com/Orlando1437/task-api-fastapi) | API de gestión de tareas / Task management API | `FastAPI` `SQLAlchemy` `MySQL` `Docker` |
 | 🏢 [**kta_yl**](https://github.com/Orlando1437/kta_yl) | Sistema de gestión para negocio familiar / Family business management app | `React` `FastAPI` `PostgreSQL` `Supabase` `Cloudflare` |
 
 <!-- Cuando subas tu tesis a GitHub, descomenta esta fila:
